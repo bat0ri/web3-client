@@ -1,0 +1,82 @@
+.user-data {
+  margin-bottom: 2rem;
+}
+
+.user-data-section {
+  margin-bottom: 1.5rem;
+}
+
+.user-data-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.user-address {
+  background: var(--bg-secondary);
+  padding: 0.875rem;
+  border-radius: var(--radius-sm);
+  display: block;
+  word-break: break-all;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.user-balance {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-success);
+  margin-top: 0.25rem;
+}
+
+.user-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.user-stat {
+  background: var(--bg-secondary);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.user-stat:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.user-stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.user-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.user-stat-value.points {
+  color: var(--accent-info);
+}
+
+.user-stat-value.strike {
+  color: var(--accent-warning);
+}
+
+@media (max-width: 768px) {
+  .user-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
